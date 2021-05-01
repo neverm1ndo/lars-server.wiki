@@ -1,5 +1,30 @@
 Наблюдатель служит для отслеживания изменений в директории с текстовымим файлами логов. Путь к директории находится в конфигурацонном файле `.env` в строке `LOGS_PATH='/lars/log/2020/09'`
 
+##№ Инициализация наблюдателя
+
+Наблюдатель объявлен в `src/shared/constants`
+```typescript
+export const watcher = new Watcher();
+```
+Функция запуска наблюдателя объявлена и определена в `src/shared/functions`
+```typescript
+import { parser, watcher } from './constants';
+export const watch = (): void => {
+  watcher.result$.subscribe((buffer: Buffer) => {
+    parser.parse(buffer).forEach((line: LogLine) => {
+      let ln = new LOG_LINE(line);
+      ln.save();
+    })
+  }, (err) => { Logger.log('error', err) });
+}
+```
+Импортирована и инициализированна в `src/Server.ts`
+```typescript
+import { watch } from '@shared/functions';
+watch();
+```
+## Обзор функций наблюдателя
+Ниже описан разбор объектов наблюдателя.
 ### Последний файл в директории
 Объект `Observable`. Возвращает `string` c имененм файла.
 ```typescript
