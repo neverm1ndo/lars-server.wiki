@@ -49,7 +49,7 @@ watch();
 ```
 ### Выделение последней записанной строки в текстовом файле лога
 Объект `Observable`. Возвращает `Buffer`.
-````typescript
+```typescript
   constructor() {
     this.result$ = new Observable<Buffer>((subscriber) => {
       if (this.watcher) {
