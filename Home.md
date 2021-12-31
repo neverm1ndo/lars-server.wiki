@@ -1,4 +1,4 @@
-![lars-logo](https://nmnd.ru/assets/lbg-lars.png)
+![lars-logo](https://nmnd.ru/assets/lbg-lars2.png)
 
 ***
 
