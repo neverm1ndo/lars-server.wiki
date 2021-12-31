@@ -29,7 +29,7 @@
 - **DELETE** — Удаление объекта
 
 # Наблюдатель и парсер
-- [Наблюдатель (Watcher)](https://github.com/neverm1ndo/lars-server/wiki/%D0%9D%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C-(Watcher))
+- [Наблюдатель (Watcher)](https://github.com/neverm1ndo/lars-server/wiki/%D0%9D%D0%B0%D0%B1%D0%BB%D1%8E%D0%B4%D0%B0%D1%82%D0%B5%D0%BB%D1%8C)
 - [Парсер (Parser)](https://github.com/neverm1ndo/lars-server/wiki/%D0%9F%D0%B0%D1%80%D1%81%D0%B5%D1%80)
 
 # Сущности WS
